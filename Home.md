@@ -22,7 +22,7 @@ KORM support bulk operations ```BulkInsert``` and ```BulkUpdate```. Thanks to th
 | Pure Ado.Net update  | ??? ms  | ??? ms  | ??? ms  | ??? ms  |
 | BulkUpdate with KORM | ??? ms  | ??? ms  | ??? ms  | ??? ms  |
 
-> This is not an official benchmark. The data contains 23 columns. It was tested on Intel Core i7 vPro, 16 GB RAM, and SSD. But for comparison it is sufficient.
+> This is not an official benchmark. The data contains 23 columns. It was tested on Intel Core i7 vPro, 16 GB RAM and SSD. But for comparison it is sufficient.
 
 ## Example
 
