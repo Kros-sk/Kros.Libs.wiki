@@ -12,7 +12,7 @@ KORM support bulk operations ```BulkInsert``` and ```BulkUpdate```. Thanks to th
 | Pure Ado.Net update  | ??? ms  | ??? ms  | ??? ms  | ??? ms  |
 | BulkUpdate with KORM | ??? ms  | ??? ms  | ??? ms  | ??? ms  |
 
-## Microsoft Access
+## Microsoft SQL Server
 
 | Operation  | 1 000 Entities  | 5 000 Entities  | 10 000 Entities  | 20 000 Entities  |
 |:---|---:|---:|---:|---:|
