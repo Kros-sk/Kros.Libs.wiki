@@ -44,3 +44,16 @@ using (var database = new Database("connectionstring ...", "ado client name ..."
         .BulkUpdate(_data);
 }
 ```
+
+---
+If you do not need to use ORM and have the source data reader available, you can use the ```SqlServerBulkInsert``` / ```SqlServerBulkUpdate``` or ```MsAccessBulkInsert``` / ```MsAccessBulkUpdate``` classes to perform bulk operations.
+
+For example:
+```
+using (var bulkInsert = new SqlServerBulkInsert("connection string"))
+{
+    bulkInsert.Insert(reader);
+}
+```
+
+For more information see [home page](https://github.com/Kros-sk/Kros.Libs/blob/master/Kros.Utils/README.md#msaccess-bulk-operations---bulk-insert-and-bulk-update).
