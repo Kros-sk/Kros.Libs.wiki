@@ -6,10 +6,10 @@ KORM support bulk operations ```BulkInsert``` and ```BulkUpdate```. Thanks to th
 
 | Operation  | 1 000 Entities  | 5 000 Entities  | 10 000 Entities  | 20 000 Entities  |
 |:---|---:|---:|---:|---:|
-| Pure Ado.Net inserts | ??? ms  | ??? ms  | ??? ms  |  ??? ms |
-| BulkInsert with KORM | ??? ms  | ??? ms  | ??? ms  |  ??? ms |
-| Pure Ado.Net update  | ??? ms  | ??? ms  | ??? ms  | ??? ms  |
-| BulkUpdate with KORM | ??? ms  | ??? ms  | ??? ms  | ??? ms  |
+| Pure Ado.Net inserts | 474 ms  | 2233 ms  | 3289 ms  |  6604 ms |
+| **BulkInsert with KORM** | **187 ms**  | **284 ms**  | **678 ms**  |  **721 ms** |
+| Pure Ado.Net update  | 350 ms  | 2878 ms  | 3354 ms  | 6011 ms  |
+| **BulkUpdate with KORM** | **86 ms**  | **542 ms**  | **644 ms** | **991 ms**  |
 
 ## Microsoft Access
 
