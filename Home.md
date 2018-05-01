@@ -27,16 +27,22 @@ KORM support bulk operations ```BulkInsert``` and ```BulkUpdate```. Thanks to th
 
 ### BulkInsert
 ```C#
-database
-    .Query<Movie>()
-    .AsDbSet()
-    .BulkInsert(_data);
+using (var database = new Database("connectionstring ...", "ado client name ..."))
+{
+    database
+       .Query<Movie>()
+       .AsDbSet()
+       .BulkInsert(_data);
+}
 ```
 
 ### BulkUpdate
 ```C#
-database
-    .Query<Movie>()
-    .AsDbSet()
-    .BulkUpdate(_data);
+using (var database = new Database("connectionstring ...", "ado client name ..."))
+{
+    database
+        .Query<Movie>()
+        .AsDbSet()
+        .BulkUpdate(_data);
+}
 ```
