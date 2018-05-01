@@ -18,7 +18,6 @@ KORM support bulk operations ```BulkInsert``` and ```BulkUpdate```. Thanks to th
 |:---|---:|---:|---:|---:|
 | Pure Ado.Net inserts | 854 ms  | 4 113 ms  | 8 241 ms  |  15 874 ms |
 | BulkInsert with KORM | 418 ms  | 480 ms  | 684 ms  |  1 105 ms |
-|   |   |   |   |   |
 | Pure Ado.Net update  | 1337 ms  | 6272 ms  | 12564 ms  | 25328 ms  |
 | BulkUpdate with KORM | 355 ms  | 702 ms  | 1035 ms  | 1898 ms  |
 > This is not an official benchmark. The data contains 23 columns. It was tested on Intel Core i7 vPro, 16 GB RAM and SSD. But for comparison it is sufficient.
